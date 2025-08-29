@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Blog - Home</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0; padding: 0;
+      background: #f8f9fa;
+    }
+    header {
+      background: #333; color: white;
+      padding: 1rem 2rem;
+      text-align: center;
+    }
+    header h1 { margin: 0; }
+    nav a {
+      color: white; margin: 0 10px; text-decoration: none;
+    }
+    .container {
+      width: 80%; margin: 2rem auto;
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: white; padding: 1rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+    .card:hover { transform: translateY(-5px); }
+    .card img {
+      width: 100%; border-radius: 10px;
+    }
+    .card h2 {
+      margin: 0.8rem 0;
+      font-size: 1.2rem;
+    }
+    .card p { color: #555; }
+    .card a {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 8px 12px;
+      background: #333; color: white;
+      border-radius: 5px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Blog</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="project.html">Project</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <img src="https://via.placeholder.com/400x200" alt="Blog Image">
+      <h2>First Blog Post</h2>
+      <p>This is a short description of the first blog post.</p>
+      <a href="project.html">Read More</a>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/400x200" alt="Blog Image">
+      <h2>Second Blog Post</h2>
+      <p>Here’s another preview of a post with more details.</p>
+      <a href="project.html">Read More</a>
+    </div>
+  </div>
+</body>
+</html>
